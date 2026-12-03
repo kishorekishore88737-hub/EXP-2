@@ -116,13 +116,12 @@ Load Characteristics:
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
 ## MODEL GRAPH
-
-<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
+## A. open circuit characteristics ( If vs Eg)
 
 ### B. Load characteristics (IL vs VL)
+<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
 
-<img width="1218" height="1280" alt="image" src="https://github.com/user-attachments/assets/eca4beb7-a713-4d22-99ce-25f81a2122ac" />
-
+<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
 ## RESULT
 
 Thus, the open circuit and load tests were conducted on the D.C. shunt generator, and its open circuit and load characteristics were obtained.
