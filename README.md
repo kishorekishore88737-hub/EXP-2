@@ -64,15 +64,17 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+Open circuit characteristics
 
-**Figure 2:** Virtual Lab simulation – open circuit test
+<img width="1230" height="836" alt="image" src="https://github.com/user-attachments/assets/3bd9d3a7-0abf-4622-9c3e-a4a486736e47" />
+
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+Load Characteristics:
 
-**Figure 3:** Virtual Lab simulation – load test
+<img width="1095" height="870" alt="image" src="https://github.com/user-attachments/assets/cf67109b-dabc-4e91-b919-b74b1d619a41" />
+
 
 ## TABULATION
 
@@ -110,17 +112,11 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ## MODEL GRAPH
 
-### A. Open circuit characteristics (If vs Eg)
-
-*[ Paste / draw the OCC graph here ]*
-
-**Figure 4:** Open circuit characteristics
+<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
-
-**Figure 5:** Load characteristics
+<img width="1218" height="1280" alt="image" src="https://github.com/user-attachments/assets/eca4beb7-a713-4d22-99ce-25f81a2122ac" />
 
 ## RESULT
 
