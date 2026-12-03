@@ -66,14 +66,19 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 Open circuit characteristics
 
-<img width="1230" height="836" alt="image" src="https://github.com/user-attachments/assets/3bd9d3a7-0abf-4622-9c3e-a4a486736e47" />
+<img width="1422" height="757" alt="Screenshot 2026-11-12 152945" src="https://github.com/user-attachments/assets/9defc742-4de8-41b3-9870-9740ad147b3a" />
+<img width="777" height="361" alt="Screenshot 2026-11-12 153002" src="https://github.com/user-attachments/assets/b3336034-7a64-4cad-b6d6-2f4364718b5f" />
+<img width="408" height="375" alt="Screenshot 2026-11-12 152953" src="https://github.com/user-attachments/assets/70b6d184-ea2b-44d8-8233-498b7707d4d2" />
 
 
 ### B. Load test – simulation
 
 Load Characteristics:
 
-<img width="1095" height="870" alt="image" src="https://github.com/user-attachments/assets/cf67109b-dabc-4e91-b919-b74b1d619a41" />
+<img width="1493" height="738" alt="Screenshot 2026-11-12 154105" src="https://github.com/user-attachments/assets/87b55241-8656-4b21-b456-93eb904d80aa" />
+<img width="1641" height="516" alt="Screenshot 2026-11-12 154142" src="https://github.com/user-attachments/assets/04fc0afa-9ce2-4911-8077-1c5749cad172" />
+
+<img width="337" height="282" alt="Screenshot 2026-11-12 154119" src="https://github.com/user-attachments/assets/a3004ded-0bcf-453b-8782-9ca258eadcdc" />
 
 
 ## TABULATION
